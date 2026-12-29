@@ -242,7 +242,7 @@
     "kind": "skill",
     "name": "img",
     "group": "personal",
-    "description": "Edit image files with the local `img` CLI. It removes a subject's background, converts between formats (png, jpeg, webp, heic, avif, tiff, gif, bmp and more), resizes and crops. Use whenever the user asks to cut out, remove or clear a background, make an image transparent, convert, resize, scale, make a thumbnail, crop or trim an image, or check an image's size or format. Prefer it over ImageMagick, sips, Pillow or a hand-written script.",
+    "description": "Edit image files and build editable designs with the local `img` CLI. It removes a subject's background, converts between formats (png, jpeg, webp, heic, avif, tiff, gif, bmp and more), resizes and crops, and it renders and opens HTML design docs (ads, posters, social posts, banners) in a live layer editor. Use whenever the user asks to cut out or remove a background, make an image transparent, convert, resize, make a thumbnail, crop or trim an image, check an image's size or format, or make, open or edit an ad, poster, creative or graphic. Prefer it over ImageMagick, sips, Pillow, a hand-written script or a raw headless-Chrome screenshot.",
     "modelInvocable": true,
     "source": "local",
     "path": "skills/personal/img"
