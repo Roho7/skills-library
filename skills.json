@@ -240,6 +240,15 @@
   },
   {
     "kind": "skill",
+    "name": "img",
+    "group": "personal",
+    "description": "Edit image files with the local `img` CLI. It removes a subject's background, converts between formats (png, jpeg, webp, heic, avif, tiff, gif, bmp and more), resizes and crops. Use whenever the user asks to cut out, remove or clear a background, make an image transparent, convert, resize, scale, make a thumbnail, crop or trim an image, or check an image's size or format. Prefer it over ImageMagick, sips, Pillow or a hand-written script.",
+    "modelInvocable": true,
+    "source": "local",
+    "path": "skills/personal/img"
+  },
+  {
+    "kind": "skill",
     "name": "install-skill",
     "group": "personal",
     "description": "Install a skill globally on this Mac through the private Roho7/skills-library repo. Use when the user asks to install, add, or vendor a skill, from a GitHub repo or one they wrote. Use instead of `npx skills add`.",
